@@ -1,0 +1,7 @@
+source_id,name,url,type,credibility_score,status,error_message,content_length,scraped_at
+1,Anthropic Prompt Engineering Tutorial,https://www.youtube.com/watch?v=T9aRN5JkmL8,youtube,6,success,,79482,2025-11-04 18:33:29.808075
+2,OpenAI Prompt Engineering,https://www.youtube.com/watch?v=ahnGLM-RC1Y,youtube,6,success,,52931,2025-11-04 18:33:30.815585
+3,Anthropic Prompt Engineering Guide,https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview,official,10,success,,5479,2025-11-04 18:33:31.818508
+4,OpenAI Prompt Engineering Guide,https://platform.openai.com/docs/guides/prompt-engineering,official,10,failed,HTTPError: 403 Client Error: Forbidden for url: https://platform.openai.com/docs/guides/prompt-engineering,0,2025-11-04 18:33:33.007174
+5,Learn Prompting,https://learnprompting.org/docs/intro,course,8,success,,10775,2025-11-04 18:33:34.015954
+6,Prompting Guide AI,https://www.promptingguide.ai/,course,8,success,,1583,2025-11-04 18:33:35.022469

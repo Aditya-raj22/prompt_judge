@@ -1,0 +1,16 @@
+cluster_id,name,description,size,representative_tip_id,representative_text
+9,structure: Design robust and effective,Cluster with 25 similar tips,25,110,Design robust and effective prompts.
+10,meta: Ask the model for,Cluster with 25 similar tips,25,75,Ask the model for feedback on its mistakes.
+4,structure: Provide clear and specific,Cluster with 21 similar tips,21,33,Provide clear and specific instructions to the model.
+2,structure: Design robust and effective,Cluster with 20 similar tips,20,62,Design robust and effective prompts for interfacing with models.
+3,context: Provide extended context for,Cluster with 5 similar tips,5,50,Provide extended context for better understanding.
+12,context: Provide extended context for,Cluster with 5 similar tips,5,50,Provide extended context for better understanding.
+1,style: Instruct the AI to,Cluster with 4 similar tips,4,59,Instruct the AI to generate a formal email.
+8,style: Instruct the AI to,Cluster with 4 similar tips,4,59,Instruct the AI to generate a formal email.
+5,meta: Experiment with new approaches,Cluster with 3 similar tips,3,16,Experiment with new approaches to see if they work.
+14,meta: Experiment with new approaches,Cluster with 3 similar tips,3,16,Experiment with new approaches to see if they work.
+6,meta: Focus on high-signal queries,Cluster with 2 similar tips,2,26,Focus on high-signal queries for effective evaluation.
+7,examples: Provide few-shot examples to,Cluster with 2 similar tips,2,38,Provide few-shot examples to demonstrate the desired behavior.
+11,meta: Focus on high-signal queries,Cluster with 2 similar tips,2,26,Focus on high-signal queries for effective evaluation.
+13,context: Step back from your,Cluster with 2 similar tips,2,19,Step back from your assumptions to communicate effectively.
+15,examples: Provide few-shot examples to,Cluster with 2 similar tips,2,38,Provide few-shot examples to demonstrate the desired behavior.

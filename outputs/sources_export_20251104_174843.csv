@@ -1,0 +1,7 @@
+source_id,name,url,type,credibility_score,status,error_message,content_length,scraped_at
+1,Anthropic Prompt Engineering Tutorial,https://www.youtube.com/watch?v=T9aRN5JkmL8,youtube,6,failed,AttributeError: type object 'YouTubeTranscriptApi' has no attribute 'get_transcript',0,2025-11-04 17:47:55.245946
+2,OpenAI Prompt Engineering,https://www.youtube.com/watch?v=ahnGLM-RC1Y,youtube,6,failed,AttributeError: type object 'YouTubeTranscriptApi' has no attribute 'get_transcript',0,2025-11-04 17:47:56.254586
+3,Anthropic Prompt Engineering Guide,https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview,official,10,success,,5479,2025-11-04 17:47:57.654341
+4,OpenAI Prompt Engineering Guide,https://platform.openai.com/docs/guides/prompt-engineering,official,10,failed,HTTPError: 403 Client Error: Forbidden for url: https://platform.openai.com/docs/guides/prompt-engineering,0,2025-11-04 17:47:58.809327
+5,Learn Prompting,https://learnprompting.org/docs/intro,course,8,success,,10775,2025-11-04 17:48:00.319789
+6,Prompting Guide AI,https://www.promptingguide.ai/,course,8,success,,1583,2025-11-04 17:48:01.606026

@@ -1,0 +1,34 @@
+# Environment variables
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache and logs
+cache/
+logs/
+__pycache__/
+*.pyc
+
+# Outputs (optional - comment out if you want to track)
+# outputs/*.csv
+
+# Python
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

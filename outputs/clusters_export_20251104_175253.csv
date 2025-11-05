@@ -1,0 +1,3 @@
+cluster_id,name,description,size,representative_tip_id,representative_text
+2,meta: Use trial and error,Cluster with 36 similar tips,36,2,Use trial and error to refine prompts.
+1,structure: Tell the model exactly,Cluster with 32 similar tips,32,35,Tell the model exactly what it will be presented with and what its task is
